@@ -18,10 +18,6 @@ dnis ; prohippers, darkshippers, t.r.a.s.h , pedos, groomers, zoos
 
 people who need to not talk to me and need to stay dni. 
 
-; vinnie / golden 
-
-reasons ; this doc. read it . im tab 18 in this  -----> https://docs.google.com/document/d/1vDg8GFksbMlRdzLRFFZYJFPAYMmUIFX-zMKMBn6g5sA/edit?tab=t.0
-
 ; rat 
 
 ; shurkienstars, sunnydbroker, mexicanbroker, fallenfolly, tinysunnyd
