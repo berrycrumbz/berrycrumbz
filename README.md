@@ -5,6 +5,8 @@
 
 were bodily 17
 
+we do smoke !!
+
 collectively taken by our wonderful psys's!! love u delta and mars <3   <   12/16/25 4/30/26   3
 
 we're very friendly don't be afraid to int with us!! we can be rude but it's always mostly a joking way.
