@@ -33,7 +33,9 @@ our host is Cherry / core!!
 
 # socials 
 discord : spiral_zzz
+
 strawpage : 
+
 pronouns : 
 
 ⛧°。 ⋆༺♱༻⋆。 °⛧
@@ -84,7 +86,7 @@ lit anyone besides dni
 
 ⋆｡˚ ☁︎ ˚｡⋆｡˚☽˚｡⋆
 
-drama thing :
+# drama thing :
 
 where i had drama in 2024 i have grown and learned that what the hell i did wasnt mature of me i had already apologized to the party of the one i had done something to. for quill and roxy, i do not care as much as i havent done anything to them
 
