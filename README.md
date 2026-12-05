@@ -42,39 +42,68 @@ pronouns :
 
 # interests : 
 LEGO: monkie kid
+
 Forsaken
+
 Dandys world
+
 Ninjago
+
 Hazbin hotel / Helluva boss ( no we ARENT one of those people.) 
+
 AVA/AVM
+
 DBD
+
 regretevator
+
 hello kitty : and friends / sanrio
+
 Homestuck ( again not one of those people )
+
 jjk
+
 law of talos / endzone
+
 luluyam
+
 metal family 
+
 overwatch
+
 my little pony
+
 popee the performer
+
 serverblight, dont join team red, anything tf2
+
 cookierun
+
 murder drones
+
 phighting
+
 animal hospital ( i dont support them )
+
 steven universe
+
 EPIC: the musical 
+
 HAMILTON: the musical 
+
 HEATHERS: the musical
+
 
 « ✦ —⋆——― ꒰ঌ·✦·໒꒱ ———⋆— ✦ »
 
 
 # DNI :
 T.R.A.S.H.
+
 MAGA ( i respect ur opinion i wont be a bitch about it) 
+
 politics 
+
 proshippers, darkshippers, radqueers, profics
 
 
