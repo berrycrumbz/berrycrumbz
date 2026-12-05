@@ -1,40 +1,95 @@
 # HEAVY NOTE; i can be heavily mentally unstable as it affects me negatively please let me jnow if i do anything to wrong you.
 
 
+# we are the bonecore collective!  ( questioning sys with PROFESSIONAL help)
+
+were bodily 17
+
+collectively taken by our wonderful psys's!! love u delta and mars <3   <   12/16/25 4/30/26   3
+
+we're very friendly don't be afraid to int with us!! we can be rude but it's always mostly a joking way.
+
+you have any issues or problems with us?? TAKE US TO DMS OR WHISPERS!! if you are uncomfortable with me do tell me and I'll stop immediately social cues are NOT our friend.
+
+no, just because we're a questioning system doesn't mean we don't know how to take system accountability. we have had drama in the past (2024) and we've learned from it. 
+
+we have random headjolts, stutters, and we are also chronically ill. 
+
+# we use we/us or just I/me. we're not good about speaking plurally so we usually use I/me. 
+
+disorders / conditions ( we dont use them for pity we like to just speak about them ) 
+autism‚ adhd‚ thyrotoxoisis‚ gerd‚ dyslexia‚ memory issues‚ sight issues‚ tachycardia‚ pcos ⁄ pmos‚ CPTSD‚ MDD‚ PICA, and tinnitus․ 
+i have proof for like 2 of these too!!!
+
+small creator on vrchat !! i make avatars and worlds. 
+
+we are very educated in disorders, conditions, and disabilities! ask us about stuff 
+
+questions about anything? I'll answer as best as I can!!
+
+our host is Cherry / core!! 
+
+# socials 
+discord : spiral_zzz
+strawpage : 
+pronouns : 
+
+⛧°。 ⋆༺♱༻⋆。 °⛧
+
+# interests : 
+LEGO: monkie kid
+Forsaken
+Dandys world
+Ninjago
+Hazbin hotel / Helluva boss ( no we ARENT one of those people.) 
+AVA/AVM
+DBD
+regretevator
+hello kitty : and friends / sanrio
+Homestuck ( again not one of those people )
+jjk
+law of talos / endzone
+luluyam
+metal family 
+overwatch
+my little pony
+popee the performer
+serverblight, dont join team red, anything tf2
+cookierun
+murder drones
+phighting
+animal hospital ( i dont support them )
+steven universe
+EPIC: the musical 
+HAMILTON: the musical 
+HEATHERS: the musical
+
+« ✦ —⋆——― ꒰ঌ·✦·໒꒱ ———⋆— ✦ »
 
 
-hi im a osdd questioning system i am not sure if its 1a or 1b, i am aware i could be in a delusion, phycosis, or i have scizophrena. here is our strawpage -- https://cherrypickingsysintro.straw.page
+# DNI :
+T.R.A.S.H.
+MAGA ( i respect ur opinion i wont be a bitch about it) 
+politics 
+proshippers, darkshippers, radqueers, profics
 
-im bodily 17
-I HAVE A HUGE HYPERFIXATION ON DISORDERS, CONDITIONS, AND DISSABILITIES!!! ASK ME AB EM
 
-conditions , dissabilities ;
-
-i have, autism, adhd, thyrotoxoisis, pcos , mdd / depression , dyslexia , sight and memory issues, CPTSD. i have CONSTANT naseua that causes headaches so dont mind me complaining. i also have gerd (stage 2 on medication!!) !!   I AM MEDICATED .
-
-rss ; I LOVE MY PARTNERS!!<3 BLUE & DOVE <333
-
-dnis ; prohippers, darkshippers, t.r.a.s.h , pedos, groomers, zoos
-
-people who need to not talk to me and need to stay dni. 
-
-; rat 
-
-; shurkienstars, sunnydbroker, mexicanbroker, fallenfolly, tinysunnyd
-
-accused age player, harasses others sexually and non seuxally. theres alot more on them
-
-; roxyraceway
-
-; quill
+₊˚ ‿︵‿︵‿︵୨୧ · · ♡ · · ୨୧‿︵‿︵‿︵ ˚₊ 
+# INT
+lit anyone besides dni
 
 
 
-im usually w2i but ifi int first dont be scared of me! im rlly friendly i swear , usually at sonic, forsaken, dandys world, osc, JJK, and lmk area!!!
+⋆｡˚ ☁︎ ˚｡⋆｡˚☽˚｡⋆
 
-USE TTGS (/j , / hvyj ) yk? i cant tell tone nor can i even control my own WAAH
-i will jokingly harass you and joke about stuff i prob shouldnt  ( like my parents death --> coping mechinism ) 
+drama thing :
 
-i do smoke and vape --> do not tell me to stop because i will want u to know that i cant nor will i ( its an addiciton and my health. ill still think about it but its slim, as ive had this addiction since 12 )
+where i had drama in 2024 i have grown and learned that what the hell i did wasnt mature of me i had already apologized to the party of the one i had done something to. for quill and roxy, i do not care as much as i havent done anything to them
 
-uhhhh thats really all ig tyty !<3
+what did i do? the demon bull king from lmk i saw a fat image of him and edited to make him fatter but the wrinkles looked like something moving around and made it look like vore. not what i intended, i had sent it to someone and they had told their partner and everything. i had gotten a death threat and whatever else. i do apologize for my actions collectively. i didnt intend any harm, and the allegations i got? ill explain them too even if quill and or roxy will never see this. 
+
+1. animal abuse : i did / do not abuse my animals, what the party told me was that i was venting about my animal dying and they were uncomfortable with it and i didnt know so i got that allegation on me, and my cat was hurt because my cats were usually outside cats ( more of strays not MINE specifically.) i tried in my power to help the cat before he ran away. i was asking for help because im broke and i couldn't take him to the vet nor was i allowed because i was 14, no drivers license or permit.
+
+2. sending rat shit to people, i didnt send rat SHIT i sent rats to people or my cousins Guinea pigs when she lived with me.
+
+   i cant even remember the rest . i never meant any harm AT ALL the death threat was uncalled for imo. 
